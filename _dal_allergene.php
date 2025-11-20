@@ -2,7 +2,8 @@
 
 class Allergene
 {
-
+    
+    private $piatto;
     private $pdo;
     public function __construct($pdo)  {
         $this->pdo=$pdo;
