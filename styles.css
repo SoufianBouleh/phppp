@@ -1,0 +1,128 @@
+/* === Reset base === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* === Corpo della pagina === */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fdf6f0; /* sfondo caldo e chiaro */
+  color: #333;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* === Layout generico === */
+header, nav, footer, article {
+  width: 100%;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+/* === Navigazione === */
+nav {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  background-color: #ffe8cc;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ff7f50;
+}
+
+/* === Tabelle === */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background-color: #ff7f50; /* corallo acceso */
+  color: white;
+  border: none;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+tr:hover {
+  background-color: #ffe8cc;
+}
+
+/* === Form === */
+form {
+  background-color: #fff8f0;
+  border: 1px solid #e0cfc2;
+  border-radius: 10px;
+  padding: 30px;
+  margin: 30px auto;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+}
+
+form input[type="text"],
+form select,
+form textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+  color: #333;
+}
+
+form input[type="radio"],
+form input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+form input[type="submit"] {
+  background-color: #ff7f50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+form input[type="submit"]:hover {
+  background-color: #ff5722;
+}
+
+/* === Footer === */
+footer {
+  text-align: center;
+  font-size: 0.9em;
+  color: #666;
+  margin-top: 40px;
+}

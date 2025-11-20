@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <title>Sagra - html edition</title>
+    </head>
+    <body>
+        <header>
+            <h1>Sagra - HTML EDITION</h1>
+        </header>
+        <div id="index">
+            <a href="piatti.php">piatti</a>
+            <a href="ricerca.php">ricerca</a>
+            <a href="inserimento.php">inserimento</a>
+
+        </div>
+
+    </nav>
+    <article>
+
+        <input type="text" id="id_piatto" value="6" />
+        <button onclick="cerca()">FAI QUALCOSA CON PIATTO X</button>
+        <pre id="output">presunto output</pre>
+
+        <script>
+                function cerca()
+                {
+                    var id=document.getElementById('id_piatto').value;
+                    var xhr = new XMLHttpRequest();//let vs var vs const
+                    var url="api.php?class=piatto&action=get&id=" + id;
+
+                    xhr.open('GET',url,true);
+
+                    xhr.onload = function() {
+                        if(xhr.status == 200){
+                            var res= JSON.parse(xhr.responseText);
+                            document.getElementById('output').textContent= xhr.responseText;
+                            alert(res.nome_piatto + "\n" + "prezzo: " +res.prezzo);
+                        }
+                    }
+                    xhr.send();
+                }
+            </script>
+    </article>
+    <footer>
+        Copyright &copy;
+        <br />
+        Seguici al baretto del paesello
+    </footer>
+</body>
+</html>
